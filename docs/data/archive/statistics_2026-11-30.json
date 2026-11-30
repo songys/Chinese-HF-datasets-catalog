@@ -1,0 +1,33 @@
+{
+  "last_updated": "2026-11-30T05:23:30.663672",
+  "statistics": {
+    "total_datasets": 11846,
+    "total_downloads": 15932841,
+    "total_likes": 59522,
+    "top_authors": {
+      "HumanCOIN": 699,
+      "RoboCOIN": 400,
+      "lianghsun": 152,
+      "ybli": 100,
+      "Travor278": 96,
+      "usa262": 90,
+      "BAAI": 86,
+      "natyu666": 81,
+      "maikeseo": 80,
+      "kusesde": 67
+    },
+    "top_tasks": {
+      "text-generation": 3528,
+      "question-answering": 1624,
+      "text-classification": 1083,
+      "translation": 520,
+      "robotics": 502,
+      "visual-question-answering": 381,
+      "automatic-speech-recognition": 350,
+      "text-retrieval": 313,
+      "image-to-text": 308,
+      "text-to-speech": 239
+    },
+    "multilingual_count": 7950
+  }
+}
